@@ -8,6 +8,7 @@ fatal error:‘stdlib.h’ when running make install for  Mac
 my solution was to 
 
 xcode —-install 
+
 pushd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/
 sudo ln -s MacOSX.sdk MacOSX10.14.sdk
 popd
